@@ -1,0 +1,4 @@
+# Index only the package source: no tests, docs, config, workflows or prose.
+*
+!src/
+!src/**
